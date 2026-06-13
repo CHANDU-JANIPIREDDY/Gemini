@@ -1,6 +1,5 @@
-import { createContext, useState } from 'react';
-
-export const Context = createContext();
+import { useState } from 'react';
+import { Context } from './Context';
 
 const ContextProvider = (props) => {
   const [input, setInput] = useState("");
